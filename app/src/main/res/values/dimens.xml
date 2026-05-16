@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_2xs">4dp</dimen>
+    <dimen name="spacing_xs">8dp</dimen>
+    <dimen name="spacing_sm">12dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_2xl">48dp</dimen>
+
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+
+    <dimen name="ping_button_size">72dp</dimen>
+    <dimen name="stop_dot_size">16dp</dimen>
+    <dimen name="bus_icon_size">32dp</dimen>
+    <dimen name="route_line_height">4dp</dimen>
+
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="card_min_height">72dp</dimen>
+</resources>

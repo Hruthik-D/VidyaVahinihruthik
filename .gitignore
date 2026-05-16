@@ -1,0 +1,31 @@
+# Android Studio / IntelliJ
+.idea/
+.gradle/
+build/
+app/build/
+*.iml
+*.iws
+*.ipr
+out/
+.kotlin/
+
+# Gradle
+local.properties
+gradle-app.setting
+.navigation/
+
+# Android
+capture.png
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+
+# Log files
+*.log
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db

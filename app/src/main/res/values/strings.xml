@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vidya-Vahini</string>
+    <string name="app_tagline">Student Commute Buddy</string>
+    <string name="app_description">Never miss your bus again. Track, Ping, Reach safely.</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">Loading…</string>
+
+    <!-- Registration -->
+    <string name="register_title">Welcome Aboard!</string>
+    <string name="register_subtitle">Let\'s get you set up in 30 seconds</string>
+    <string name="hint_name">Your Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_emergency_contact">Parent/Guardian Phone</string>
+    <string name="btn_get_started">Get Started →</string>
+    <string name="error_name_required">Please enter your name</string>
+    <string name="error_phone_required">Please enter your phone number</string>
+    <string name="error_phone_invalid">Please enter a valid 10-digit phone number</string>
+    <string name="error_emergency_required">Please enter emergency contact number</string>
+
+    <!-- Route Selection -->
+    <string name="routes_title">Select Your Route</string>
+    <string name="routes_subtitle">Choose your daily college commute route</string>
+    <string name="routes_stops">%d stops</string>
+    <string name="routes_distance">%d km</string>
+    <string name="routes_active_users">%d active</string>
+    <string name="btn_select_route">Select This Route</string>
+    <string name="hint_search_routes">Search routes…</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Live Tracker</string>
+    <string name="dashboard_no_updates">No updates yet today</string>
+    <string name="dashboard_be_first">Be the first to ping! 🚌</string>
+    <string name="dashboard_eta_prefix">Bus expected at your stop in</string>
+    <string name="dashboard_eta_minutes">%d min</string>
+    <string name="dashboard_eta_passed">Bus may have already passed your stop</string>
+    <string name="dashboard_last_ping">Last seen at %1$s by %2$s • %3$s ago</string>
+    <string name="dashboard_active_riders">%d students tracking</string>
+    <string name="btn_ping_bus">🚌 Bus Is Here!</string>
+    <string name="btn_report_breakdown">⚠️ Report Issue</string>
+
+    <!-- Ping -->
+    <string name="ping_title">Bus Spotted!</string>
+    <string name="ping_subtitle">Which stop did the bus just cross?</string>
+    <string name="ping_success">Ping sent! All students on this route are notified.</string>
+    <string name="btn_send_ping">Send Ping</string>
+
+    <!-- History -->
+    <string name="history_title">Today\'s Pings</string>
+    <string name="history_empty">No pings yet today. Be the first!</string>
+    <string name="history_ping_by">%1$s spotted bus at %2$s</string>
+
+    <!-- Breakdown -->
+    <string name="breakdown_title">Report an Issue</string>
+    <string name="breakdown_subtitle">Alert other students about problems</string>
+    <string name="hint_breakdown_description">Describe the issue (e.g., Bus tire punctured near Old Bridge)</string>
+    <string name="btn_submit_report">Submit Report</string>
+    <string name="breakdown_success">Issue reported! All students on this route are alerted.</string>
+    <string name="breakdown_active_title">⚠️ Active Alerts</string>
+    <string name="breakdown_resolved">Mark as Resolved</string>
+    <string name="breakdown_no_active">No active issues. All clear! ✅</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="profile_your_route">Your Route</string>
+    <string name="profile_your_stop">Your Stop</string>
+    <string name="profile_change_route">Change Route</string>
+    <string name="profile_emergency_contact">Emergency Contact</string>
+    <string name="profile_edit_info">Edit Info</string>
+    <string name="profile_save_changes">Save Changes</string>
+    <string name="profile_info_updated">Profile updated successfully!</string>
+    <string name="profile_help_support">Help &amp; Support</string>
+    <string name="profile_share_app">Share App with Friends</string>
+    <string name="share_message">Hey! Check out Vidya-Vahini, the app for tracking our college bus. Download it here: [Link]</string>
+    <string name="btn_safe_reach">✅ I\'ve Reached Safely</string>
+    <string name="safe_reach_success">Safe reach notification sent to your emergency contact!</string>
+    <string name="safe_reach_already">You\'ve already confirmed safe reach today.</string>
+    <string name="btn_logout">Reset Profile</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- General -->
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_no_internet">No internet connection. Some features may not work.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+    <string name="time_just_now">just now</string>
+    <string name="time_minutes_ago">%d min ago</string>
+    <string name="time_hours_ago">%d hr ago</string>
+</resources>
